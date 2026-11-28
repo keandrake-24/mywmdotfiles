@@ -49,6 +49,7 @@ OPTIONAL=(
 
 OPTIONAL_AUR=(
     auto-cpufreq
+    wshowlyrics
 )
 
 echo "install core apps.."
@@ -63,7 +64,7 @@ if [ "$install" == "y" ];  then
     sudo pacman -S "${OPTIONAL[@]}"
 fi
 
-echo "do you want to install the one AUR optional: auto-cpufreq for laptop batteries?? (y/n): "
+echo "do you want to install AUR optional: auto-cpufreq for laptop batteries and wshowlyrics for spotify?? (y/n): "
 read install
 if [ "$install" == "y" ];  then
     echo "ok installing..."
