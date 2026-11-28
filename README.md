@@ -43,3 +43,4 @@
 * fastfetch (display everything about your system in neat form)
 * starship (makes your terminal look good )
 * auto-cpufreq (optimizes battery usage on laptops up to 150%)
+* wshowlyrics (adds a cool overlay for spotify playing lyrics)
